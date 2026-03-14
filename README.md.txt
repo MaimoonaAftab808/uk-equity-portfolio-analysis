@@ -41,6 +41,9 @@ Built an equal-weighted portfolio of 6 major UK stocks and tested:
 - Simple strategies often underperform passive investing
 - Proper backtesting reveals real strategy limitations
 
+**Key Insight**: Buy & hold outperformed SMA by 203% cumulative. SMA reduced drawdowns but transaction costs likely explain underperformance.
+
+
 ## Technical Implementation
 
 ```python
